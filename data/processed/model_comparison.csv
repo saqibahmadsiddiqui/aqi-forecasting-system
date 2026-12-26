@@ -1,6 +1,6 @@
 model,f1_score,accuracy,precision,recall,version,is_best
-Sklearn Gradient Boosting,0.9978,0.9978,0.9978,0.9978,local,True
-Gradient Boosting,0.9975,0.9975,0.9975,0.9975,local,False
-Lightgbm,0.9975,0.9975,0.9975,0.9975,local,False
-Random Forest,0.9957,0.9957,0.9957,0.9957,local,False
-Decision Tree,0.9943,0.9943,0.9943,0.9943,local,False
+Lightgbm,0.9968,0.9968,0.9968,0.9968,local,True
+Gradient Boosting,0.9957,0.9957,0.9957,0.9957,local,False
+Sklearn Gradient Boosting,0.9953,0.9953,0.9953,0.9953,local,False
+Decision Tree,0.9932,0.9932,0.9932,0.9932,local,False
+Random Forest,0.9928,0.9928,0.9928,0.9928,local,False
