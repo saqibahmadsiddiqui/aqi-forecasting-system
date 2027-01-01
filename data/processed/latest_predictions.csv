@@ -1,4 +1,4 @@
 date,day_name,average_aqi,min_aqi,max_aqi,category,warning,timestamp
-2027-01-01,Friday,5,5,5,Very Poor,HAZARDOUS! Avoid all outdoor exertion.,2026-12-31 06:00:42
-2027-01-02,Saturday,5,5,5,Very Poor,HAZARDOUS! Avoid all outdoor exertion.,2026-12-31 06:00:42
-2027-01-03,Sunday,5,5,5,Very Poor,HAZARDOUS! Avoid all outdoor exertion.,2026-12-31 06:00:42
+2027-01-02,Saturday,5,5,5,Very Poor,HAZARDOUS! Avoid all outdoor exertion.,2027-01-01 06:30:31
+2027-01-03,Sunday,5,5,5,Very Poor,HAZARDOUS! Avoid all outdoor exertion.,2027-01-01 06:30:31
+2027-01-04,Monday,5,5,5,Very Poor,HAZARDOUS! Avoid all outdoor exertion.,2027-01-01 06:30:31
